@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321105332302",
+    "project_id": "al-mizan-app-d9964",
+    "storage_bucket": "al-mizan-app-d9964.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321105332302:android:cb6e2cf16d9f9bcc8e9b1f",
+        "android_client_info": {
+          "package_name": "com.example.al_mizan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdfZkGRQfan6uGQfsOu52HPZ4O63diwh4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

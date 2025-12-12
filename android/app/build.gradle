@@ -1,0 +1,58 @@
+plugins {
+    id("com.android.application")
+    id("kotlin-android")
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id("dev.flutter.flutter-gradle-plugin")
+    
+    // 💡 TAMBAHKAN PLUGIN INI (Format Baru):
+    id("com.google.gms.google-services") 
+}
+
+android {
+    namespace = "com.example.al_mizan"
+    compileSdk = flutter.compileSdkVersion
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_11.toString()
+    }
+
+    defaultConfig {
+        // Pastikan applicationId ini SAMA dengan yang di Firebase Console
+        applicationId = "com.example.al_mizan"
+        
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+        
+        // Tambahkan ini jika nanti ada error multidex (opsional tapi disarankan)
+        multiDexEnabled = true 
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.getByName("debug")
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    // 💡 TAMBAHKAN DEPENDENCY FIREBASE (Format Baru):
+    // Import the Firebase BoM
+    implementation(platform("com.google.firebase:firebase-bom:32.7.0"))
+    
+    // Tidak perlu menentukan versi untuk library Firebase lainnya
+    // (karena sudah diatur oleh BoM)
+    implementation("com.google.firebase:firebase-analytics")
+    implementation("com.google.firebase:firebase-firestore") 
+}
